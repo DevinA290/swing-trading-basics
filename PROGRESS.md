@@ -17,7 +17,9 @@
 cd ~/projects/swing-trading-basics && git add -A && git commit -m "Update site" && git push
 ```
 
-It redeploys on its own in a minute or two. If a changed picture still shows the old version, rename
+It redeploys on its own in a minute or two. This repo's own git settings send pushes through the
+`gh` login (DevinA290), because the Mac's saved GitHub password belongs to another account and gets a
+403. If a push is ever refused, check `gh auth status`. If a changed picture still shows the old version, rename
 the file (or add `?v=2` to its `src` in `index.html`) so browsers fetch the new one.
 
 **To unpublish** (takes the site offline; the repo and files stay as they are):
