@@ -1,5 +1,18 @@
 # Progress
 
+## 2026-12-15: stop limit lesson with real screenshots, DMI settings
+
+- Lesson 13 (Stop loss): the three text placeholders are now five real steps (`sl1.jpg` to `sl5.jpg`).
+  Added "Stop and limit: which is which" with a price ladder (HTML/CSS, `.lad`), why leave a gap, how
+  to pick them, GTC not Day, and a "Watch out" box. The placeholder style (`.slot`) is gone from
+  `index.html` because nothing used it any more. No screenshots are missing from the page now.
+- Lesson 8: added step 4, the DMI colors (`dmi.jpg`).
+- Glossary: added Stop limit order and Stop price.
+- Lesson 9 already pointed to the "in the money" explanation, so nothing changed there.
+- How the phone screenshots are made, for next time: crop the 1320x2868 original to 1320x2543 starting
+  150 pixels down, cover any account number with a flat #E8E8E8 box, draw the red box (#D64545, about
+  4 pixels, rounded), resize to 560x1079, save as JPEG quality 84.
+
 ## 2026-12-15: strikes and puts explained
 
 - New Lesson 10, "Strikes and puts, spelled out", in Part 3 right after Option basics. It was too long
