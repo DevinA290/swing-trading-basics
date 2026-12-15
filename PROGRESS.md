@@ -1,5 +1,14 @@
 # Progress
 
+## 2026-12-15: strikes and puts explained
+
+- New Lesson 10, "Strikes and puts, spelled out", in Part 3 right after Option basics. It was too long
+  to fit inside Lesson 9, so it is its own lesson. Lesson 9 is unchanged.
+- Renumbered: The Step 2 alert is now Lesson 11, Place a trade is 12, Stop loss is 13. No links
+  pointed at lesson numbers, so none needed changing (`account.html` and `step3.html` untouched).
+- Glossary: updated Call, Put and Strike, added Time value.
+- Added one small table style (`.tbl`) to `index.html` for the call and put examples.
+
 ## Published on 2026-12-13
 
 - Repo: https://github.com/DevinA290/swing-trading-basics (public).
